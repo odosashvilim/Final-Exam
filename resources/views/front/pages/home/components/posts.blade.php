@@ -28,6 +28,7 @@
                             {{-- Badge --}}
                             <div class="badge bg-primary bg-gradient rounded-pill mb-2">
                                 {{ $post->category ?? 'News' }}
+                                <!-- ეს ვერ გავიგე -->
                             </div>
 
                             <a class="text-decoration-none link-dark stretched-link"

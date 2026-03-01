@@ -8,6 +8,7 @@ use Illuminate\Http\Request;
 
 class ServiceController extends Controller
 {
+    // იგივე შენიშვნებია რაც Admin\PostController - ში.
     public function index() {
         $services = Service::latest()->paginate(10);
         return view('admin.services.index', compact('services'));

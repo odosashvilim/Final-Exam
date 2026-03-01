@@ -8,6 +8,7 @@ use Illuminate\Http\Request;
 
 class PostController extends Controller
 {
+    // ეს უნდა იყოს ცალკე HomeCoontroller
     public function home()
     {
         $services = Service::latest()->take(4)->get();
@@ -25,8 +26,12 @@ class PostController extends Controller
 
     public function show(Post $post)
     {
+        // Frontend-ში არ გჭირდება admin.posts.show, front.pages.posts.show და შესაბამისი view- ი.
         return view('admin.posts.show', compact('post'));
     }
+
+
+    // დანარჩენი მეთოდები უნდა იყოს Admin\PostController-ში, რადგან ეს არის frontend-ის PostController და აქ არ გჭირდება create, store, edit, update, destroy მეთოდები.
 
     public function create()
     {
